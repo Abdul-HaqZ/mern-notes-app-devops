@@ -1,4 +1,6 @@
-# MERN Notes App
+# MERN Notes App — DevOps Deployment Project
+
+> **Attribution:** The original MERN notes application is by [atanu3000](https://github.com/atanu3000/MERN_Notes_App). My work in this repository is the deployment layer around it: Dockerfiles, Kubernetes manifests, and the GitHub Actions CI/CD workflow, built as a software construction and deployment project at FAST-NUCES.
 
 A simple MERN (MongoDB, Express.js, React, Node.js) notes app for managing your notes.
 
